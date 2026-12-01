@@ -64,3 +64,6 @@ pip install -r requirements.txt
 
 ```bash
 stream
+## Live Demo
+
+Try SpamShield here: [Open SpamShield App](https://spamshield-parinitha.streamlit.app/)
